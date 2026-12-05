@@ -1,6 +1,6 @@
 # Portfolio
 
-Personal site of Charles Henry Stas Boyeldieu, backend developer (Ruby on Rails): [www.stasboyeldieu.com](https://www.stasboyeldieu.com).
+Personal site of Charles Henry Stas Boyeldieu, backend software engineer (Ruby on Rails): [www.stasboyeldieu.com](https://www.stasboyeldieu.com).
 
 Plain HTML, CSS and JS, no build step and no tracking. Served by GitHub Pages from `master`.
 
