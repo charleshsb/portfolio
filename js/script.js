@@ -84,6 +84,7 @@ function setupResumeLinks() {
 
 const ACTIONS = [
   { label: 'go to experience', run: () => { location.hash = '#experience'; } },
+  { label: 'go to projects', run: () => { location.hash = '#projects'; } },
   { label: 'go to stack', run: () => { location.hash = '#stack'; } },
   { label: 'go to about', run: () => { location.hash = '#about'; } },
   { label: 'go to contact', run: () => { location.hash = '#contact'; } },
